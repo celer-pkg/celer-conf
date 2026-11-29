@@ -41,7 +41,7 @@ Files here extend Celer's built-in registry — the same `name` + `version` repl
   paths   = ["doxygen-1.14.0/bin"]
 ```
 
-Required: `name`, `version`, `url`. Optional: `default`, `sha256`, `archive`, `paths`, `vars`, `envs`. Python build dependencies use a `python3:` prefix, e.g. `"python3:mako@1.3.10"`. See [Build Tools](https://github.com/celer-pkg/celer/blob/master/docs/en-US/article_build_tools.md).
+Required: `name`, `version`, `url`. Optional: `default`, `sha256`, `archive`, `paths`, `vars`, `envs`. Python build dependencies use a `python3:` prefix, e.g. `"python3:mako@1.3.10"`. See [Build Tools](https://github.com/celer-pkg/celer/blob/master/docs/en-US/base_practice_build_tools.md).
 
 ## Platforms
 
@@ -76,7 +76,7 @@ Included platforms:
 - **aarch64-linux:** `aarch64-linux-ubuntu-18.04-gcc-7.5.0`, `aarch64-linux-ubuntu-22.04-gcc-11.5.0`
 - **x86_64-windows:** `x86_64-windows-clang-21.1.4`, `x86_64-windows-{msvc,clang-cl}-{community,enterprise}-14` (the MSVC entries point at a locally installed Visual Studio via `file:///`)
 
-See [Platform Configuration](https://github.com/celer-pkg/celer/blob/master/docs/en-US/article_platform.md).
+See [Platform Configuration](https://github.com/celer-pkg/celer/blob/master/docs/en-US/base_practice_platform.md).
 
 ## Projects
 
@@ -93,7 +93,7 @@ macros = ["MICRO_VAR1=value1"]   # C/C++ macros
   version = "3.11.5"
 ```
 
-`ports_baseline` is required, everything else optional. Ports can be overridden per project under `projects/<project>/<lib>/<version>/port.toml` (or `projects/<project>/ports/...` for imported third-party ports); those win over the global `ports/` repo. Without a project, Celer uses the built-in `default` project. See [Project Configuration](https://github.com/celer-pkg/celer/blob/master/docs/en-US/article_project.md).
+`ports_baseline` is required, everything else optional. Ports can be overridden per project under `projects/<project>/<lib>/<version>/port.toml` (or `projects/<project>/ports/...` for imported third-party ports); those win over the global `ports/` repo. Without a project, Celer uses the built-in `default` project. See [Project Configuration](https://github.com/celer-pkg/celer/blob/master/docs/en-US/base_practice_project.md).
 
 ## Notes
 
