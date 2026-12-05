@@ -37,7 +37,7 @@ macros = [
 # Optional project-level Python configuration. Keep this table last in the file.
 [python]
   # Python version to install, e.g. "3.11" or "3.11.5".
-  version = "3.11"
+  version = "3.10"
 
   # Conda channels used to resolve Python packages.
   conda_channels = ["https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge"]
