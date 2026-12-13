@@ -68,7 +68,7 @@ Required: `name`, `version`, `url`. Optional: `default`, `sha256`, `archive`, `p
 ```
 
 - **Mandatory Fields**: `url`, `sha256` (skipped for `file:///`), `name` (`gcc`/`clang`/`clang-cl`/`msvc`/`qcc`), `version`, `system_name`, `system_processor`, `host`, `crosstool_prefix`, `cc`, `cxx`.   
-- **Optional Fields**: `cflags`/`cxxflags`/`ldflags`, `cmake_vars`, `cmake_policy_version_minimum`, `envs`, auxiliary tools. Rootfs requires `url`, `sha256`, `path`, `pkg_config_path`.
+- **Optional Fields**: `cflags`/`cxxflags`/`ldflags`, `c_standard`, `cxx_standard`, `cmake_vars`, `cmake_policy_version_minimum`, `envs`, auxiliary tools. Rootfs requires `url`, `sha256`, `path`, `pkg_config_path`.
 
 Included platforms:
 

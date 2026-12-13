@@ -4,6 +4,7 @@
   path = "LLVM-21.1.4-win64/bin"
   name = "clang"
   version = "21.1.4"
+  cxx_standard = "c++20"
   system_name = "Windows"
   system_processor = "x86_64"
   host = "x86_64-w64-windows-gnu"
