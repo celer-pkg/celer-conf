@@ -4,6 +4,7 @@
   path = "qnx800/host/linux/x86_64/usr/bin"
   name = "qcc"
   version = "12.2.0"
+  c_standard = "c17"
   cxx_standard = "c++14"
   system_name = "QNX"
   system_processor = "aarch64"

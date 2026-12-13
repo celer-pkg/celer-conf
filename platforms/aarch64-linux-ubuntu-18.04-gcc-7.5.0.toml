@@ -4,6 +4,7 @@
   path = "gcc-ubuntu-7.5.0-x86_64-aarch64-linux-gnu/bin"
   name = "gcc"
   version = "7.5.0"
+  c_standard = "c11"
   cxx_standard = "c++14"
   system_name = "linux"
   system_processor = "aarch64"
